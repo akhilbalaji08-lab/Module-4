@@ -22,7 +22,8 @@ except IndexError:
 ```
 
 ## Output
-![Uploading 742803303-f0bb6335-3b33-440d-89b0-6eec13206008.png…]()
+<img width="1157" height="227" alt="742803303-f0bb6335-3b33-440d-89b0-6eec13206008" src="https://github.com/user-attachments/assets/8abc3cac-9e9d-4a50-8785-f915686a9ec5" />
+
 
 
 
